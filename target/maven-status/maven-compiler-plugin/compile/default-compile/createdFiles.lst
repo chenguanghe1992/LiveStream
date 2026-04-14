@@ -1,0 +1,9 @@
+com\CampusToursLive\ai\bankend\BackendApplication.class
+com\CampusToursLive\ai\bankend\controller\UserController.class
+com\CampusToursLive\ai\bankend\service\UserService.class
+com\CampusToursLive\ai\bankend\repository\UserRepository.class
+com\CampusToursLive\ai\bankend\controller\FacebookLiveController.class
+com\CampusToursLive\ai\bankend\model\User.class
+com\CampusToursLive\ai\bankend\config\WebConfig.class
+com\CampusToursLive\ai\bankend\dto\RequestInfo.class
+com\CampusToursLive\ai\bankend\service\RequestInfoService.class
