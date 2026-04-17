@@ -22,6 +22,8 @@ public class UserController {
 
     @Autowired
     RequestInfoService requestInfoService;
+    
+    //TODO: test the incoming IP
 
     @GetMapping("/user/{email}")
     public ResponseEntity<?> getUser(@PathVariable String email, HttpServletRequest request) {
